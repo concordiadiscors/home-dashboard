@@ -1,0 +1,51 @@
+# NOT INSTALLED YET. Move to packages/ once the smart plug and the iPad's battery sensor exist, and
+# replace the two assumed ids. Keeps the wall iPad's battery between 30 % and 80 % (house PR #23).
+# Battery level comes from the Home Assistant companion app on the iPad.
+automation:
+  - id: spare_ipad_charging_window
+    alias: Spare iPad charging window (30–80 %)
+    mode: single
+    triggers:
+      - trigger: numeric_state
+        entity_id: sensor.spare_ipad_battery_level     # assumed: companion app battery level
+        below: 30
+        id: low
+      - trigger: numeric_state
+        entity_id: sensor.spare_ipad_battery_level
+        above: 80
+        id: full
+      - trigger: homeassistant
+        event: start
+        id: start
+    actions:
+      - choose:
+          - conditions:
+              - condition: or
+                conditions:
+                  - condition: trigger
+                    id: low
+                  - condition: and
+                    conditions:
+                      - condition: trigger
+                        id: start
+                      - condition: numeric_state
+                        entity_id: sensor.spare_ipad_battery_level
+                        below: 30
+            sequence:
+              - action: switch.turn_on
+                target: {entity_id: switch.spare_ipad_charger}   # assumed: the smart plug
+          - conditions:
+              - condition: or
+                conditions:
+                  - condition: trigger
+                    id: full
+                  - condition: and
+                    conditions:
+                      - condition: trigger
+                        id: start
+                      - condition: numeric_state
+                        entity_id: sensor.spare_ipad_battery_level
+                        above: 80
+            sequence:
+              - action: switch.turn_off
+                target: {entity_id: switch.spare_ipad_charger}

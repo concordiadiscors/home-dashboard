@@ -1,0 +1,46 @@
+# Round 4: the same crops and placements as round 3 (the drawing moved to the hand, not the geometry).
+# Home view 1 (h1 by day, h2 at night) as a stock picture-elements card: a sketch for the build, not
+# tested on Home Assistant. Entity ids are assumed: one light group per room (Helpers > Group > Light
+# group). Files go in /config/www/bureau/ and are served at /local/bureau/; use the day/ or night/ set.
+# The base is the whole drawing field (750 x 693) with every lamp off. Each overlay is the same drawing
+# with that room's lamps all on or all off, cropped to the room in one view; left/top are the crop's
+# centre as a percentage of the base, which picture-elements centres with translate(-50%, -50%).
+# The White Room appears in three views, so it has three image elements on the one entity.
+type: picture-elements
+image: /local/bureau/day/house-base.svg
+elements:
+  - type: image
+    entity: light.white_room
+    image: /local/bureau/day/white-room-plan-unlit.svg
+    state_image:
+      "on": /local/bureau/day/white-room-plan-lit.svg
+      "off": /local/bureau/day/white-room-plan-unlit.svg
+    tap_action: { action: navigate, navigation_path: /dashboard-house/white-room }
+    style: { left: 16.266667%, top: 74.314574%, width: 17.066667% }
+  - type: image
+    entity: light.white_room
+    image: /local/bureau/day/white-room-section-unlit.svg
+    state_image:
+      "on": /local/bureau/day/white-room-section-lit.svg
+      "off": /local/bureau/day/white-room-section-unlit.svg
+    tap_action: { action: navigate, navigation_path: /dashboard-house/white-room }
+    style: { left: 62.400000%, top: 35.353535%, width: 14.933333% }
+  - type: image
+    entity: light.white_room
+    image: /local/bureau/day/white-room-elevation-unlit.svg
+    state_image:
+      "on": /local/bureau/day/white-room-elevation-lit.svg
+      "off": /local/bureau/day/white-room-elevation-unlit.svg
+    tap_action: { action: navigate, navigation_path: /dashboard-house/white-room }
+    style: { left: 16.266667%, top: 35.064935%, width: 17.066667% }
+  - type: image
+    entity: light.kitchen
+    image: /local/bureau/day/kitchen-plan-unlit.svg
+    state_image:
+      "on": /local/bureau/day/kitchen-plan-lit.svg
+      "off": /local/bureau/day/kitchen-plan-unlit.svg
+    tap_action: { action: navigate, navigation_path: /dashboard-house/kitchen }
+    style: { left: 35.200000%, top: 60.317460%, width: 18.400000% }
+# The title-block column (outside, thermostats, music, list) is stock cards beside this one in a
+# sections view: weather-forecast, two tiles with the target-temperature feature, media-control,
+# and a tile on the shopping list's count. See NOTES.md for what the theme cannot reach.

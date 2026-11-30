@@ -1,0 +1,25 @@
+# Bureau dashboard support: the night flag that picks the drawing set and the theme.
+# Loaded with `homeassistant: packages: !include_dir_named packages` (see configuration.snippet.yaml).
+template:
+  - binary_sensor:
+      - name: Bureau night
+        unique_id: bureau_night
+        icon: mdi:weather-night
+        # Night drawings and theme while the sun is down. Change here to follow a schedule instead.
+        state: "{{ is_state('sun.sun', 'below_horizon') }}"
+
+automation:
+  - id: bureau_theme_follows_night
+    alias: Bureau theme follows night
+    description: Sets the backend-selected theme to Bureau Night after sunset and Bureau Day after sunrise.
+    mode: restart
+    triggers:
+      - trigger: state
+        entity_id: binary_sensor.bureau_night
+        to: ["on", "off"]
+      - trigger: homeassistant
+        event: start
+    actions:
+      - action: frontend.set_theme
+        data:
+          name: "{{ 'Bureau Night' if is_state('binary_sensor.bureau_night', 'on') else 'Bureau Day' }}"
