@@ -44,10 +44,38 @@ python3 tests/render.py "$(which hass)" render/   # screenshots of both views, d
 3. Copy `config/themes`, `config/packages`, `config/dashboards` and `config/www/bureau` into the Pi's
    `HA_CONFIG_DIR`, merge `config/configuration.snippet.yaml` into its `configuration.yaml`, run the
    configuration check, and restart Home Assistant.
-4. Make a non-admin user for the iPad (fewer header buttons), with its theme set to "Backend-selected", so
-   the night automation drives it.
-5. On the iPad: open `http://folio.local:8123/dashboard-house/home` in the companion app (or Safari, added
-   to the Home Screen), auto-lock off, Guided Access on.
+4. Set up the wall iPad as below.
+
+## Wall panel (kiosk) on the spare iPad
+
+The spare iPad is a 5th-generation iPad (iPad6,11, 2017) on iOS 16.7, with the Home Assistant app installed.
+It stays on the dashboard all the time; nothing here needs HACS.
+
+1. **A user of its own.** In Home Assistant, Settings > People > add "Wall iPad", login allowed, not an
+   administrator. Log the app in as that user. A non-admin sees no settings, so a guest cannot change anything
+   from the panel.
+2. **Only this dashboard.** Logged in as that user on the iPad, open the profile page: set the default
+   dashboard to "House", the sidebar to "Always hidden", and the theme to "Backend-selected", so the
+   sunset automation switches day and night.
+3. **Always on.** iPad Settings > Display & Brightness > Auto-Lock > Never. Turn off notifications and
+   Night Shift for the panel; keep True Tone off so the paper colour stays paper.
+4. **Locked to the app.** Settings > Accessibility > Guided Access on, with a passcode. Open the Home
+   Assistant app and triple-click the top button to start it. The iPad then stays in the app until the passcode
+   is entered. The mount hides the home button, so the top button is the only way out.
+5. **Power.** The charger runs through a smart plug; `config/packages-pending/ipad_charging.yaml` keeps the
+   battery between 30 and 80 % from the app's battery sensor. Install it once the plug is paired.
+
+What stock Home Assistant cannot hide: the thin header with the view tabs and the menu buttons. The tabs are
+useful (Home, rooms); hiding the rest would need the kiosk-mode plugin from HACS, which is off the table unless
+Loïc adds HACS.
+
+## On the Mac and the iPhone
+
+One dashboard serves every screen. The sidebar views reflow on their own: on the Mac the drawing grows beside
+the readings; on an iPhone (under about 600 px wide) the readings stack under the drawing. Phones get a
+portrait version of each drawing (Atelier round 6), shown with a stock `screen` visibility condition, so the
+lettering and tap targets stay large enough. Checked in Chromium at 390 x 664 and 1440 x 820 with the
+landscape drawings (2 Dec 2026); not yet on a real iPhone or Mac Safari.
 
 ## Rules
 

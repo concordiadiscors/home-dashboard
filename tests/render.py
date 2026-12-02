@@ -114,7 +114,9 @@ def shoot(access, tok, out):
               "expires": int(time.time() * 1000) + tok["expires_in"] * 1000}
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path="/opt/pw-browsers/chromium-1243/chrome-linux64/chrome") if pathlib.Path("/opt/pw-browsers/chromium-1243/chrome-linux64/chrome").exists() else p.chromium.launch()
-        ctx = browser.new_context(viewport={"width": 1024, "height": 748}, device_scale_factor=2)
+        import os
+        w, h = (int(x) for x in os.environ.get("VIEWPORT", "1024x748").split("x"))
+        ctx = browser.new_context(viewport={"width": w, "height": h}, device_scale_factor=2)
         ctx.add_init_script(f"localStorage.setItem('hassTokens', {json.dumps(json.dumps(tokens))});"
                             "localStorage.setItem('dockedSidebar', JSON.stringify('always_hidden'));")
         page = ctx.new_page()
@@ -131,7 +133,7 @@ def shoot(access, tok, out):
                     page.evaluate("document.fonts.ready")
                     time.sleep(2.5)
                     name = f"{view}-{'night' if night else 'day'}-{'lit' if on else 'unlit'}.png"
-                    page.screenshot(path=str(out / name))
+                    page.screenshot(path=str(out / name), full_page=os.environ.get("FULL") == "1")
                     print("shot", name)
         # Fonts actually in use, from the page.
         fonts = page.evaluate("Array.from(document.fonts).filter(f => f.status === 'loaded').map(f => f.family + ' ' + f.weight)")
