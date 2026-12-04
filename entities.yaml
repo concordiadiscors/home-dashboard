@@ -10,11 +10,11 @@ house:
 rooms:
   white_room:
     group: {id: light.white_room, status: assumed}      # light group of every White Room light
-    filament: {id: light.white_room_filament, status: assumed}  # light group of the five Hue filament bulbs
+    filament: {id: light.white_room_white_room, status: checked}  # Hue room: the five filament bulbs (house#29)
     reading_lamp: {id: light.white_room_reading_lamp, status: assumed}
     shelf_left: {id: switch.white_room_shelf_left, status: assumed}
     shelf_right: {id: switch.white_room_shelf_right, status: assumed}
     speaker: {id: media_player.white_room, status: assumed}
   kitchen:
-    group: {id: light.kitchen, status: assumed}          # light group of the seven Hue spots
+    group: {id: light.kitchen_kitchen, status: checked}  # Hue room: the seven pelmet spots (house#29)
 night: {id: binary_sensor.bureau_night, status: defined in config/packages/bureau.yaml}

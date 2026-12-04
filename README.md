@@ -38,9 +38,10 @@ python3 tests/render.py "$(which hass)" render/   # screenshots of both views, d
 ## Install on the Pi
 
 1. Read the real entity ids and set them in `entities.yaml` (status `checked`), then `python3 scripts/build.py`.
-2. In Home Assistant, create the light groups the dashboard expects (Settings > Devices > Helpers >
-   Group > Light group): `light.white_room` (every White Room light), `light.white_room_filament` (the five
-   Hue filament bulbs), `light.kitchen` (the seven spots). The bookshelf plugs stay switches.
+2. The five White Room filament bulbs and the seven kitchen spots are already grouped as Hue rooms:
+   `light.white_room_white_room` and `light.kitchen_kitchen` (read from the live Home Assistant on 3 Dec
+   2026, house#29). Create only `light.white_room` (every White Room light) in Settings > Devices >
+   Helpers > Group > Light group. The bookshelf plugs stay switches.
 3. Copy `config/themes`, `config/packages`, `config/dashboards` and `config/www/bureau` into the Pi's
    `HA_CONFIG_DIR`, merge `config/configuration.snippet.yaml` into its `configuration.yaml`, run the
    configuration check, and restart Home Assistant.

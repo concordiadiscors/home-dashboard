@@ -49,7 +49,7 @@ views:
         top: 35.064935%
         width: 17.066667%
     - type: image
-      entity: light.kitchen
+      entity: light.kitchen_kitchen
       image: /local/bureau/home/day/kitchen-plan-unlit.svg?v=4fd3fee9a6
       state_image:
         'on': /local/bureau/home/day/kitchen-plan-lit.svg?v=7ef22eada2
@@ -107,7 +107,7 @@ views:
         top: 35.064935%
         width: 17.066667%
     - type: image
-      entity: light.kitchen
+      entity: light.kitchen_kitchen
       image: /local/bureau/home/night/kitchen-plan-unlit.svg?v=31b94a421e
       state_image:
         'on': /local/bureau/home/night/kitchen-plan-lit.svg?v=1d73e8bb32
@@ -181,7 +181,7 @@ views:
     image: /local/bureau/white-room/day/room-base.svg?v=d634735dbc
     elements:
     - type: image
-      entity: light.white_room_filament
+      entity: light.white_room_white_room
       image: /local/bureau/white-room/day/filament-unlit.svg?v=b598d6207e
       state_image:
         'on': /local/bureau/white-room/day/filament-lit.svg?v=2f0038f79c
@@ -236,7 +236,7 @@ views:
     image: /local/bureau/white-room/night/room-base.svg?v=2fc168862c
     elements:
     - type: image
-      entity: light.white_room_filament
+      entity: light.white_room_white_room
       image: /local/bureau/white-room/night/filament-unlit.svg?v=39328f1bbd
       state_image:
         'on': /local/bureau/white-room/night/filament-lit.svg?v=f77a4e45e0
@@ -302,7 +302,7 @@ views:
     view_layout:
       position: sidebar
   - type: tile
-    entity: light.white_room_filament
+    entity: light.white_room_white_room
     name: Filament bulbs
     tap_action:
       action: toggle

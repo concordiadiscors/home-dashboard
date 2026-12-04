@@ -15,7 +15,7 @@ input_text:
 
 template:
   - light:
-      - name: White Room filament
+      - name: White Room White Room
         unique_id: fx_wr_filament
         state: "{{ is_state('input_boolean.wr_filament', 'on') }}"
         turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.wr_filament}}
@@ -25,7 +25,7 @@ template:
         state: "{{ is_state('input_boolean.wr_reading', 'on') }}"
         turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.wr_reading}}
         turn_off: {action: input_boolean.turn_off, target: {entity_id: input_boolean.wr_reading}}
-      - name: Kitchen
+      - name: Kitchen Kitchen
         unique_id: fx_kitchen
         state: "{{ is_state('input_boolean.kitchen', 'on') }}"
         turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.kitchen}}
@@ -77,7 +77,7 @@ light:
   - platform: group
     name: White Room
     unique_id: fx_wr_group
-    entities: [light.white_room_filament, light.white_room_reading_lamp]
+    entities: [light.white_room_white_room, light.white_room_reading_lamp]
 
 climate:
   - platform: generic_thermostat
