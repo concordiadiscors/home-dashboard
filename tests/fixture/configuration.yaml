@@ -1,0 +1,30 @@
+# Test fixture only: a throwaway Home Assistant with stand-in entities under the ids the dashboard
+# assumes, so the dashboard can be rendered and checked off the Pi. Never copy this to the Pi.
+homeassistant:
+  name: Fixture
+  latitude: 52.66
+  longitude: -8.63
+  elevation: 10
+  unit_system: metric
+  time_zone: Europe/Dublin
+  country: IE
+  packages: !include_dir_named packages
+frontend:
+  themes: !include_dir_merge_named themes
+api:
+auth:
+onboarding:
+config:
+sun:
+lovelace:
+  resource_mode: yaml
+  resources:
+    - url: /local/bureau/fonts.css
+      type: css
+  dashboards:
+    dashboard-house:
+      mode: yaml
+      title: House
+      icon: mdi:home-outline
+      show_in_sidebar: true
+      filename: dashboards/house.yaml

@@ -1,0 +1,20 @@
+# The one place the dashboard names Home Assistant entities.
+# Every id here is ASSUMED until it has been read from the live Home Assistant at folio.local:8123
+# (status: assumed | checked). Change an id here, then run `python3 scripts/build.py`.
+house:
+  weather: {id: weather.forecast_home, status: assumed}
+  thermostat_downstairs: {id: climate.downstairs, status: assumed}
+  thermostat_upstairs: {id: climate.upstairs, status: assumed}
+  shopping_list: {id: todo.shopping_list, status: assumed}
+  speaker: {id: media_player.white_room, status: assumed}
+rooms:
+  white_room:
+    group: {id: light.white_room, status: assumed}      # light group of every White Room light
+    filament: {id: light.white_room_white_room, status: checked}  # Hue room: the five filament bulbs (house#29)
+    reading_lamp: {id: light.white_room_reading_lamp, status: assumed}
+    shelf_left: {id: switch.white_room_shelf_left, status: assumed}
+    shelf_right: {id: switch.white_room_shelf_right, status: assumed}
+    speaker: {id: media_player.white_room, status: assumed}
+  kitchen:
+    group: {id: light.kitchen_kitchen, status: checked}  # Hue room: the seven pelmet spots (house#29)
+night: {id: binary_sensor.bureau_night, status: defined in config/packages/bureau.yaml}

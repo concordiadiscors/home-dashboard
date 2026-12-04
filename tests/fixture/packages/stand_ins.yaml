@@ -1,0 +1,104 @@
+# Stand-in entities with the ids the dashboard assumes (entities.yaml). Fixture only.
+input_boolean:
+  wr_filament: {initial: true}
+  wr_reading: {initial: true}
+  wr_shelf_left: {initial: true}
+  wr_shelf_right: {initial: false}
+  kitchen: {initial: true}
+  heater_down: {initial: true}
+  heater_up: {initial: false}
+input_number:
+  speaker_volume: {min: 0, max: 1, step: 0.01, initial: 0.18}
+input_text:
+  track: {initial: "Gymnopédie No. 1"}
+  artist: {initial: "Erik Satie"}
+
+template:
+  - light:
+      - name: White Room White Room
+        unique_id: fx_wr_filament
+        state: "{{ is_state('input_boolean.wr_filament', 'on') }}"
+        turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.wr_filament}}
+        turn_off: {action: input_boolean.turn_off, target: {entity_id: input_boolean.wr_filament}}
+      - name: White Room reading lamp
+        unique_id: fx_wr_reading
+        state: "{{ is_state('input_boolean.wr_reading', 'on') }}"
+        turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.wr_reading}}
+        turn_off: {action: input_boolean.turn_off, target: {entity_id: input_boolean.wr_reading}}
+      - name: Kitchen Kitchen
+        unique_id: fx_kitchen
+        state: "{{ is_state('input_boolean.kitchen', 'on') }}"
+        turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.kitchen}}
+        turn_off: {action: input_boolean.turn_off, target: {entity_id: input_boolean.kitchen}}
+  - switch:
+      - name: White Room shelf left
+        unique_id: fx_wr_shelf_left
+        state: "{{ is_state('input_boolean.wr_shelf_left', 'on') }}"
+        turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.wr_shelf_left}}
+        turn_off: {action: input_boolean.turn_off, target: {entity_id: input_boolean.wr_shelf_left}}
+      - name: White Room shelf right
+        unique_id: fx_wr_shelf_right
+        state: "{{ is_state('input_boolean.wr_shelf_right', 'on') }}"
+        turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.wr_shelf_right}}
+        turn_off: {action: input_boolean.turn_off, target: {entity_id: input_boolean.wr_shelf_right}}
+      - name: Heater down
+        unique_id: fx_heater_down
+        state: "{{ is_state('input_boolean.heater_down', 'on') }}"
+        turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.heater_down}}
+        turn_off: {action: input_boolean.turn_off, target: {entity_id: input_boolean.heater_down}}
+      - name: Heater up
+        unique_id: fx_heater_up
+        state: "{{ is_state('input_boolean.heater_up', 'on') }}"
+        turn_on: {action: input_boolean.turn_on, target: {entity_id: input_boolean.heater_up}}
+        turn_off: {action: input_boolean.turn_off, target: {entity_id: input_boolean.heater_up}}
+  - weather:
+      - name: Forecast Home
+        unique_id: fx_weather
+        condition_template: "rainy"
+        temperature_template: "{{ 8.4 }}"
+        humidity_template: "{{ 88 }}"
+        forecast_daily_template: >
+          {{ [ {'datetime': (now() + timedelta(days=1)).isoformat(), 'condition': 'rainy', 'temperature': 9, 'templow': 5},
+               {'datetime': (now() + timedelta(days=2)).isoformat(), 'condition': 'cloudy', 'temperature': 10, 'templow': 6},
+               {'datetime': (now() + timedelta(days=3)).isoformat(), 'condition': 'partlycloudy', 'temperature': 11, 'templow': 4} ] }}
+  - sensor:
+      - name: Downstairs temperature
+        unique_id: fx_t_down
+        unit_of_measurement: "°C"
+        device_class: temperature
+        state: "19.6"
+      - name: Upstairs temperature
+        unique_id: fx_t_up
+        unit_of_measurement: "°C"
+        device_class: temperature
+        state: "18.1"
+
+light:
+  - platform: group
+    name: White Room
+    unique_id: fx_wr_group
+    entities: [light.white_room_white_room, light.white_room_reading_lamp]
+
+climate:
+  - platform: generic_thermostat
+    name: Downstairs
+    unique_id: fx_climate_down
+    heater: switch.heater_down
+    target_sensor: sensor.downstairs_temperature
+    target_temp: 20
+  - platform: generic_thermostat
+    name: Upstairs
+    unique_id: fx_climate_up
+    heater: switch.heater_up
+    target_sensor: sensor.upstairs_temperature
+    target_temp: 17.5
+
+media_player:
+  - platform: universal
+    name: White Room
+    unique_id: fx_speaker
+    state_template: "playing"
+    attributes:
+      media_title: input_text.track
+      media_artist: input_text.artist
+      volume_level: input_number.speaker_volume

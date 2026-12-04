@@ -1,0 +1,42 @@
+# Round 5: the White Room as a stock picture-elements card (day set). A sketch for the build, not
+# tested on Home Assistant. Entity ids are assumed: the five filament bulbs as one light group
+# (Helpers > Group > Light group), the reading lamp, and the two bookshelf plugs as switches.
+# Files go in /config/www/bureau/day/ and are served at /local/bureau/day/. The base is the whole
+# drawing field (750 x 693) with every lamp off; each overlay is the same drawing with that one
+# light on or off, cropped to it; left/top are the crop centre as a percentage of the base, which
+# picture-elements centres with translate(-50%, -50%). A tap toggles the light.
+type: picture-elements
+image: /local/bureau/day/room-base.svg
+elements:
+  - type: image
+    entity: light.white_room_filament
+    image: /local/bureau/day/filament-unlit.svg
+    state_image:
+      "on": /local/bureau/day/filament-lit.svg
+      "off": /local/bureau/day/filament-unlit.svg
+    tap_action: { action: toggle }
+    style: { left: 42.133333%, top: 25.252525%, width: 14.133333% }
+  - type: image
+    entity: light.white_room_reading_lamp
+    image: /local/bureau/day/reading-lamp-unlit.svg
+    state_image:
+      "on": /local/bureau/day/reading-lamp-lit.svg
+      "off": /local/bureau/day/reading-lamp-unlit.svg
+    tap_action: { action: toggle }
+    style: { left: 24.400000%, top: 42.857143%, width: 10.133333% }
+  - type: image
+    entity: switch.white_room_shelf_left
+    image: /local/bureau/day/shelf-left-unlit.svg
+    state_image:
+      "on": /local/bureau/day/shelf-left-lit.svg
+      "off": /local/bureau/day/shelf-left-unlit.svg
+    tap_action: { action: toggle }
+    style: { left: 24.400000%, top: 29.004329%, width: 10.933333% }
+  - type: image
+    entity: switch.white_room_shelf_right
+    image: /local/bureau/day/shelf-right-unlit.svg
+    state_image:
+      "on": /local/bureau/day/shelf-right-lit.svg
+      "off": /local/bureau/day/shelf-right-unlit.svg
+    tap_action: { action: toggle }
+    style: { left: 56.533333%, top: 29.004329%, width: 10.933333% }

@@ -1,0 +1,230 @@
+{
+  "$description": "Files copied unchanged from concordiadiscors/atelier. Never edit them here; a new drawing is a new Atelier round, copied in again.",
+  "repository": "concordiadiscors/atelier",
+  "pull_request": 17,
+  "branch": "claude/project-thread-d578ob",
+  "commit": "6b72f1de8385b3c29bf9abcb4d2ac8fb465658d5",
+  "copied": "2026-11-30",
+  "files": [
+    {
+      "path": "config/www/bureau/home/day/house-base.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/day/house-base.svg",
+      "sha256": "e433ed2a1994b4a7c5eaa888b2a97962fdbfe2520a7bc252020fb4a0de609135"
+    },
+    {
+      "path": "config/www/bureau/home/day/kitchen-plan-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/day/kitchen-plan-lit.svg",
+      "sha256": "7ef22eada2c753803b0d84676816f0abc1371616a43a57e47528bd228d3c793c"
+    },
+    {
+      "path": "config/www/bureau/home/day/kitchen-plan-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/day/kitchen-plan-unlit.svg",
+      "sha256": "4fd3fee9a6d9ce922048c11b2129650fdc894ffb8ddb50ba6a1c86e3ad4ac10a"
+    },
+    {
+      "path": "config/www/bureau/home/day/white-room-elevation-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/day/white-room-elevation-lit.svg",
+      "sha256": "62dffaf5da84124f07405f3874677dea08a4aeff1bb3ac1174c1ae2938883516"
+    },
+    {
+      "path": "config/www/bureau/home/day/white-room-elevation-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/day/white-room-elevation-unlit.svg",
+      "sha256": "f244bf43737b0537df341347e99e40f00f0bece1ce71ace53f3d6e5c8082bed1"
+    },
+    {
+      "path": "config/www/bureau/home/day/white-room-plan-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/day/white-room-plan-lit.svg",
+      "sha256": "164da1d7b7d423c090e6c47f12314e4683fe04949c4271fa70b4655717f7ccc5"
+    },
+    {
+      "path": "config/www/bureau/home/day/white-room-plan-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/day/white-room-plan-unlit.svg",
+      "sha256": "169b4d18793ed13306bace366c39a69328c86b5d267ad6ae1a37b6f80fd2ca73"
+    },
+    {
+      "path": "config/www/bureau/home/day/white-room-section-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/day/white-room-section-lit.svg",
+      "sha256": "59b1ddbf8d63eacd4cbb14b494a9d9f6c2a725f8edfce58aba00c828d1c32507"
+    },
+    {
+      "path": "config/www/bureau/home/day/white-room-section-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/day/white-room-section-unlit.svg",
+      "sha256": "188aa05f054644c7a4e90a95986e63ff925b56dc8993a1daab8902137e003ce8"
+    },
+    {
+      "path": "config/www/bureau/home/night/house-base.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/night/house-base.svg",
+      "sha256": "08dc815d31d6b86e28bebcafb8eb681fb96e3ea9bed03e982aa8ec67e732ff56"
+    },
+    {
+      "path": "config/www/bureau/home/night/kitchen-plan-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/night/kitchen-plan-lit.svg",
+      "sha256": "1d73e8bb321f88843d31a3a84efc2fec2cb02f60b48053083cffcc932dfdd403"
+    },
+    {
+      "path": "config/www/bureau/home/night/kitchen-plan-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/night/kitchen-plan-unlit.svg",
+      "sha256": "31b94a421e73f4128c83b2077ac6b26613437919e66e86e61a95b02e8cb37c77"
+    },
+    {
+      "path": "config/www/bureau/home/night/white-room-elevation-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/night/white-room-elevation-lit.svg",
+      "sha256": "be72cb4f22b4b1c8180ae3641ff11e50022721e75285a7e4f6ab170caa408787"
+    },
+    {
+      "path": "config/www/bureau/home/night/white-room-elevation-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/night/white-room-elevation-unlit.svg",
+      "sha256": "7c9c7159b564504c5002255331a55fa8fba4258df4a35217acfae80c93868cb5"
+    },
+    {
+      "path": "config/www/bureau/home/night/white-room-plan-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/night/white-room-plan-lit.svg",
+      "sha256": "e22b27218f339e1f7f5b332bfd56e97ef8c18f16691ad194b6850bb0838ac034"
+    },
+    {
+      "path": "config/www/bureau/home/night/white-room-plan-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/night/white-room-plan-unlit.svg",
+      "sha256": "bf205093604035c96506851d1eff6f7abce147b11e8f19eb1a337638cc8e1d14"
+    },
+    {
+      "path": "config/www/bureau/home/night/white-room-section-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/night/white-room-section-lit.svg",
+      "sha256": "03ea27ebf807985b1a96f20247695c4aae2e5f75b963342a08f0ba8ef7e20509"
+    },
+    {
+      "path": "config/www/bureau/home/night/white-room-section-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/night/white-room-section-unlit.svg",
+      "sha256": "0118b2f01ea4680814b319a507013fd8b4c83e87b6110a054527941511758541"
+    },
+    {
+      "path": "config/www/bureau/white-room/day/filament-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/day/filament-lit.svg",
+      "sha256": "2f0038f79c0061b79da983e848498007a535a4fb4b33c1fe680a00a8dc04a3ea"
+    },
+    {
+      "path": "config/www/bureau/white-room/day/filament-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/day/filament-unlit.svg",
+      "sha256": "b598d6207e85c1b593a8b4c9eef08f1e497188d86785448c81a8e25e5153184f"
+    },
+    {
+      "path": "config/www/bureau/white-room/day/reading-lamp-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/day/reading-lamp-lit.svg",
+      "sha256": "b5044b6707f2aee4d7bdca95faba1fc35d6b6164b82aa87106657c1f3043b97b"
+    },
+    {
+      "path": "config/www/bureau/white-room/day/reading-lamp-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/day/reading-lamp-unlit.svg",
+      "sha256": "c9087eee031a283e0897976814302b50573caea2eb46fd7f12f408cc60db4c7c"
+    },
+    {
+      "path": "config/www/bureau/white-room/day/room-base.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/day/room-base.svg",
+      "sha256": "d634735dbcd58c176d6d1a0a1ff9ca6321bb6fb7e1bca3c149e4cfcc9e3f398a"
+    },
+    {
+      "path": "config/www/bureau/white-room/day/shelf-left-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/day/shelf-left-lit.svg",
+      "sha256": "38e8944d04cb38ee2ea7628c5f8c0f42ab3192ff4ed12d556911085b4e35283d"
+    },
+    {
+      "path": "config/www/bureau/white-room/day/shelf-left-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/day/shelf-left-unlit.svg",
+      "sha256": "cf0040e2df169554db7144bea6832031e4acff7018ffb753d29d7f88365a42ba"
+    },
+    {
+      "path": "config/www/bureau/white-room/day/shelf-right-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/day/shelf-right-lit.svg",
+      "sha256": "0d832e2482b9940f473952ad1dffb7ffc380c4e23088354ee9ccd54bb81a9f6a"
+    },
+    {
+      "path": "config/www/bureau/white-room/day/shelf-right-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/day/shelf-right-unlit.svg",
+      "sha256": "bf3a9a835ea13e6c46a01e2ac292b9ec4d0966c10ad90deaf39005af03077309"
+    },
+    {
+      "path": "config/www/bureau/white-room/night/filament-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/night/filament-lit.svg",
+      "sha256": "f77a4e45e0c2ea6ed09df01736f1ac190db365a3e5c882bcd05648dce2948941"
+    },
+    {
+      "path": "config/www/bureau/white-room/night/filament-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/night/filament-unlit.svg",
+      "sha256": "39328f1bbdcd454c7dfafd0dcd363100102e8e7f0a3b28d20adacc219997951d"
+    },
+    {
+      "path": "config/www/bureau/white-room/night/reading-lamp-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/night/reading-lamp-lit.svg",
+      "sha256": "b2acde82256f3444d84f4ef86937ebaee2bb4fc9f9962cafe15bb1097f666d14"
+    },
+    {
+      "path": "config/www/bureau/white-room/night/reading-lamp-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/night/reading-lamp-unlit.svg",
+      "sha256": "3750b91a984dc1d8d2ba98163899c84c01347b9b152b1b82e26f139a5e754a51"
+    },
+    {
+      "path": "config/www/bureau/white-room/night/room-base.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/night/room-base.svg",
+      "sha256": "2fc168862c094b1c8737e3e84ad59c7938d3db249fb12ce185d2ddc26ffc7126"
+    },
+    {
+      "path": "config/www/bureau/white-room/night/shelf-left-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/night/shelf-left-lit.svg",
+      "sha256": "49afbe94e9b8bff8ab8a7a1f5d168f351322cf42b730c226b4e196484e36ab67"
+    },
+    {
+      "path": "config/www/bureau/white-room/night/shelf-left-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/night/shelf-left-unlit.svg",
+      "sha256": "47cb0c31b335903b3b16a443b537dff51cb9491a1d1c9fa20ebe211ecaf756d8"
+    },
+    {
+      "path": "config/www/bureau/white-room/night/shelf-right-lit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/night/shelf-right-lit.svg",
+      "sha256": "4e611d8cc8ec470b9c55149bcd05919121bce997fa4cdbeca05083138a8145a6"
+    },
+    {
+      "path": "config/www/bureau/white-room/night/shelf-right-unlit.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/night/shelf-right-unlit.svg",
+      "sha256": "95c450b397b6301c52717c5e7fb48848e14666bc27ee66859b647151e2770c20"
+    },
+    {
+      "path": "config/www/bureau/fonts/IBMPlexMono-Regular.ttf",
+      "source": "reviews/2026-11-29-ha-dashboard/round-1/maker-a/fonts/IBMPlexMono-Regular.ttf",
+      "sha256": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46"
+    },
+    {
+      "path": "config/www/bureau/fonts/IBMPlexMono-SemiBold.ttf",
+      "source": "reviews/2026-11-29-ha-dashboard/round-1/maker-a/fonts/IBMPlexMono-SemiBold.ttf",
+      "sha256": "d3c38e55c78f5b0f28009fddba4834ec503278936a5986032424c9bd2d23aa46"
+    },
+    {
+      "path": "config/www/bureau/fonts/OFL-IBMPlexMono.txt",
+      "source": "reviews/2026-11-29-ha-dashboard/round-1/maker-a/fonts/OFL-IBMPlexMono.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "path": "config/www/bureau/fonts/OFL-SourceSerif4.txt",
+      "source": "reviews/2026-11-29-ha-dashboard/round-1/maker-a/fonts/OFL-SourceSerif4.txt",
+      "sha256": "5f94c3fd3a23131a417ab5a0c8452de57e70c3cfb9f604d88241f7065ebf9fd9"
+    },
+    {
+      "path": "config/www/bureau/fonts/SourceSerif4-Variable.ttf",
+      "source": "reviews/2026-11-29-ha-dashboard/round-1/maker-a/fonts/SourceSerif4[opsz,wght].ttf",
+      "sha256": "97b2d4da6e3cb494b5a1e66ae176914d852ccabef49e0c02c0df25f3e39aca0b"
+    },
+    {
+      "path": "config/www/bureau/marks/mark-32px-disc.svg",
+      "source": "reviews/2026-11-29-ha-dashboard/round-1/maker-a/marks/mark-32px-disc.svg",
+      "sha256": "2c1af0d3c61316a5d0050b4ee990fd1517a02aa3bbed4c32b94d1d733c9264e7"
+    },
+    {
+      "path": "design/home-picture-elements.yaml",
+      "source": "reviews/2026-11-29-ha-dashboard/round-4/maker-a/overlay/picture-elements.yaml",
+      "sha256": "51acd160e3a7270f8cfd9e9becbfbd345b505c022dbf31450fef0d6020806f22"
+    },
+    {
+      "path": "design/white-room-picture-elements.yaml",
+      "source": "reviews/2026-11-29-ha-dashboard/round-5/maker-a/overlay/picture-elements-day.yaml",
+      "sha256": "44c4753068e66e29a32972283db00d6de5de83667ec197480ec89865dc043461"
+    }
+  ]
+}
